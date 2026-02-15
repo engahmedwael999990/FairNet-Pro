@@ -19,3 +19,4 @@ FairNet Pro is a Hybrid Machine Learning solution designed to optimize internet 
 4. Train Model: `python src/3_model_pipeline.py`
 5. Launch App: `streamlit run app_advanced.py`"# FairNet-Pro" 
 "# FairNet-Pro" 
+Admin password:depi2026
